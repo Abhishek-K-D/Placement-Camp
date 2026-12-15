@@ -7,6 +7,17 @@ public class linkedlistsum {
         }
     }
     public static void main(String[] args) {
+        main head = build(1,2,3,4,5,6,7,8,9,10);
+        main slow = head;
+        main fast = head;
+        int count = 1;
+        while(fast!=null && fast.next != null){
+            slow = slow.next;
+            fast = fast.next.next;
+        }
+        System.out.println("Middle Element for "+count+" iteration is: " + slow.val);
+    }
+
         // main head = build(1,2,3,4,5,6,7,8,9,10);
         // main curr = head;
         // int sum = 0;
@@ -36,17 +47,17 @@ public class linkedlistsum {
         // System.out.println(max);
         // System.out.println(min);
 
-        main head = build(10, 20, 30, 40);
-        main prev = null, curr = head;
-        while(curr != null){
-            main next = curr.next;
-            curr.next = prev;
-            prev = curr;
-            curr = next;
-        }
-        head = prev;
-        display(head);
-    }
+    //     main head = build(10, 20, 30, 40);
+    //     main prev = null, curr = head;
+    //     while(curr != null){
+    //         main next = curr.next;
+    //         curr.next = prev;
+    //         prev = curr;
+    //         curr = next;
+    //     }
+    //     head = prev;
+    //     display(head);
+    // }
     static main build(int... values){
         main head = null, tail  = null;
         for(int value : values){
