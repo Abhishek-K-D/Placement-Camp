@@ -7,24 +7,45 @@ public class linkedlistsum {
         }
     }
     public static void main(String[] args) {
-        main head = build(1,2,3,4,5,6,7,8,9,10);
-        main curr = head;
-        int sum = 0;
-        int even = 0;
-        int odd = 0;
-        while(curr!=null){
-            sum = sum + curr.val;
-            if(curr.val%2==0){
-                even = even + curr.val;
-            }
-            else{
-                odd = odd+ curr.val;
-            }
-            curr = curr.next;
+        // main head = build(1,2,3,4,5,6,7,8,9,10);
+        // main curr = head;
+        // int sum = 0;
+        // int even = 0;
+        // int odd = 0;
+        // int max = Integer.MIN_VALUE;
+        // int min = Integer.MAX_VALUE;
+        // while(curr!=null){
+        //     sum = sum + curr.val;
+        //     if(curr.val%2==0){
+        //         even = even + curr.val;
+        //     }
+        //     else{
+        //         odd = odd+ curr.val;
+        //     }
+        //     if(max < curr.val){
+        //         max = curr.val;
+        //     }
+        //     if(min > curr.val){
+        //         min = curr.val;
+        //     }
+        //     curr = curr.next;
+        // }
+        // System.out.println("Summation of Node elements is : "+sum);
+        // System.out.println(even);
+        // System.out.println(odd);
+        // System.out.println(max);
+        // System.out.println(min);
+
+        main head = build(10, 20, 30, 40);
+        main prev = null, curr = head;
+        while(curr != null){
+            main next = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = next;
         }
-        System.out.println("Summation of Node elements is : "+sum);
-        System.out.println(even);
-        System.out.println(odd);
+        head = prev;
+        display(head);
     }
     static main build(int... values){
         main head = null, tail  = null;
