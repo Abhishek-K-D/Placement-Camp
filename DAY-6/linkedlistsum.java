@@ -46,7 +46,7 @@ public class linkedlistsum {
         // System.out.println(odd);
         // System.out.println(max);
         // System.out.println(min);
-
+    
     //     main head = build(10, 20, 30, 40);
     //     main prev = null, curr = head;
     //     while(curr != null){
@@ -56,7 +56,7 @@ public class linkedlistsum {
     //         curr = next;
     //     }
     //     head = prev;
-    //     display(head);
+    //     display(head);a
     // }
     static main build(int... values){
         main head = null, tail  = null;
