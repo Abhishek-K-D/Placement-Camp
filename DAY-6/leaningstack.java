@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-class Stack {
+class leaningstack {
     private static final int[] stack = new int[100];
     private static int counter = 0;
 

@@ -6,7 +6,7 @@ import java.util.*;
 public class stack {
 
     public static void main(String[]args){
-        Stack<Integer> a = new Stack<>();
+        leaningstack<Integer> a = new leaningstack<>();
 
         a.push(10);
         a.push(20);
